@@ -7,7 +7,7 @@ I started out in the lab and ended up in the data. With an MSc in Applied Bioinf
 
 **What I do**
 - 🔍 **Investigate**: Dig into messy, complex datasets to find what matters
-- 📈 **Visualise**: Build clear, interactive dashboards in Tableau
+- 📈 **Visualise**: Build clear, interactive dashboards in Tableau & PowerBI
 - 🧪 **Model**: Apply statistics to real-world data
 - 🗄️ **Engineer**: Design databases and data workflows with SQL and Alteryx
 
