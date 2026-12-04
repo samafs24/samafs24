@@ -26,7 +26,10 @@ I started out in the lab and ended up in the data. With an MSc in Applied Bioinf
 
 <p>
   <a href="https://www.credly.com/badges/0f9248f2-2bb9-49e1-986e-8ef42ccddc5f/public_url">
-    <img src="Certifications/alteryx-designer-core-certification.png">
+    <img src="Certifications/alteryx-designer-core-certification.png" alt="Alteryx Designer Core Certified" width="150">
+  </a>
+  <a href="https://trailhead.salesforce.com/en/credentials/certification-detail-print/?searchString=Ktrax3sA9dFFItex+TTAS9SBfgtQLhz6oORtFSU9WXOfP3jfufhqsPpw1a4C0n6G">
+    <img src="Certifications/2025-04_Badge_SF-Certified_Tab-Data-Analyst_High-Res.png" alt="Salesforce Certified Tableau Data Analyst" width="150">
   </a>
 </p>
 
